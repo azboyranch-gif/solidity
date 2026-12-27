@@ -2023,7 +2023,7 @@ workflows:
       - t_ubu_soltest_deprecated_evm_versions: *requires_b_ubu
 
       # Build in a Docker container (on Alpine Linux)
-      - b_alpine_docker: *requires_nothing
+      - b_alpine_docker: *requires_nothing*
 
   nightly-ossfuzz:
 
